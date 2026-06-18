@@ -1,0 +1,6 @@
+/venv
+*.csv
+*.tsv
+*.jpg
+*.png
+*.jpeg
